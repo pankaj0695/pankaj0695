@@ -2,9 +2,9 @@
 
 ## 🚀 About Me
 
-- 🌱 I'm currently learning **Flutter**
+- 🌱 I'm currently learning **Android**
 - 👨‍💻 Explore my Portfolio website at [thepankajgupta.com](https://thepankajgupta.com/)
-- 💬 Ask me about **MERN, React Native, Django etc.**
+- 💬 Ask me about **Next.js, React Native, Flutter, AI/ML etc.**
 - 📫 How to reach me: pankaj.gupta6905@gmail.com
 
 ## 🛠️ Skills

@@ -5,11 +5,9 @@
 
 <br/>
 
-<h1>Hi, I'm Pankaj Gupta</h1>
-
 <a href="https://thepankajgupta.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1000&color=33CCCC&center=false&vCenter=true&width=500&height=46&lines=Full+Stack+Developer+%40+Infotek+Solutions;Building+AI-powered+products+end+to+end;ETHGlobal+Mumbai+2026+Winner;GitHub+Campus+Expert+%C2%B7+GDG+Organizer;Open+to+full-time+roles+from+Jan+2027">
-  <img alt="Full Stack Developer building AI-powered products" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=1000&color=0F8B8D&center=false&vCenter=true&width=500&height=46&lines=Full+Stack+Developer+%40+Infotek+Solutions;Building+AI-powered+products+end+to+end;ETHGlobal+Mumbai+2026+Winner;GitHub+Campus+Expert+%C2%B7+GDG+Organizer;Open+to+full-time+roles+from+Jan+2027">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="560" alt="Hi, I'm Pankaj Gupta — Full Stack Developer at Infotek Solutions, building AI-powered products end to end. ETHGlobal Mumbai 2026 winner, GitHub Campus Expert and GDG Organizer, open to full-time roles from January 2027.">
 </picture></a>
 
 <a href="https://thepankajgupta.com"><img src="https://img.shields.io/badge/Portfolio-0F8B8D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -29,18 +27,19 @@
 
 ## Experience
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience-dark.svg">
-  <img src="./assets/experience-light.svg" width="100%" alt="Full Stack Developer at Infotek Solutions, Australia (Nov 2026 – present). Full Stack Developer Intern at WabiSabi Tech Solutions (Jun – Oct 2026). Summer Intern at IIT Bombay (Jun – Aug 2026). Open Source Developer at AnkiDroid (Dec 2025 – Apr 2026). AI Research and GenAI Intern at VESIT (Jun 2024 – Jul 2025).">
-</picture>
-
-<p align="right"><sub><a href="https://github.com/pankaj0695/vid2log">Vid2Log</a> · <a href="https://github.com/ankidroid/Anki-Android/issues?q=is%3Apr%20author%3Apankaj0695%20is%3Amerged">My merged AnkiDroid PRs</a></sub></p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-1-dark.svg"><img src="./assets/exp-1-light.svg" width="100%" alt="Full Stack Developer at Infotek Solutions, Australia (Nov 2026 – present)"></picture><br/>
+<a href="https://wabisabitech.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-2-dark.svg"><img src="./assets/exp-2-light.svg" width="100%" alt="Full Stack Developer Intern at WabiSabi Tech Solutions (Jun – Oct 2026)"></picture></a><br/>
+<a href="https://github.com/pankaj0695/vid2log"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-3-dark.svg"><img src="./assets/exp-3-light.svg" width="100%" alt="Summer Intern at IIT Bombay (Jun – Aug 2026) — built Vid2Log"></picture></a><br/>
+<a href="https://github.com/ankidroid/Anki-Android/issues?q=is%3Apr%20author%3Apankaj0695%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-4-dark.svg"><img src="./assets/exp-4-light.svg" width="100%" alt="Open Source Developer at AnkiDroid (Dec 2025 – Apr 2026) — see my merged PRs"></picture></a><br/>
+<a href="https://thepankajgupta.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/exp-5-dark.svg"><img src="./assets/exp-5-light.svg" width="100%" alt="AI Research and GenAI Intern at VESIT (Jun 2024 – Jul 2025)"></picture></a>
+</p>
 
 ## Recognition
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/recognition-dark.svg">
-  <img src="./assets/recognition-light.svg" width="100%" alt="Winner, ETHGlobal Mumbai 2026 · GitHub Campus Expert, one of only 141 worldwide · GDG on Campus Organizer leading 1,500+ students · Top 10 of 19K+ at Odoo Hackathon 2025 · Top 40 of 15,000+ teams at Union Bank of India iDEA 2.0 · Winner, Code-O-Fiesta state-level hackathon">
+  <img src="./assets/recognition-light.svg" width="100%" alt="Winner, ETHGlobal Mumbai 2026 · GitHub Campus Expert, one of only 141 worldwide · GDG on Campus Organizer leading 1,700+ students · Top 10 of 19K+ at Odoo Hackathon 2025 · Top 40 of 15,000+ teams at Union Bank of India iDEA 2.0 · Winner, Code-O-Fiesta state-level hackathon">
 </picture>
 
 ## Featured Projects

@@ -9,7 +9,18 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk@v3
+      - id: try1
+        continue-on-error: true
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#0f8b8d&color_dots=#ebedf0,#b7e4e4,#6fd0d0,#22aaaa,#0f8b8d
+            dist/snake-dark.svg?palette=github-dark&color_snake=#33cccc&color_dots=#161b22,#0f4d4f,#167c7e,#22aaaa,#33cccc
+      - if: steps.try1.outcome == 'failure'
+        run: sleep 30
+      - if: steps.try1.outcome == 'failure'
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |

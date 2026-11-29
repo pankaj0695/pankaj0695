@@ -3,8 +3,6 @@
   <img src="./software.gif" align="right" width="22%" alt="Animated laptop with code, a lightbulb and a spinning gear">
 </picture>
 
-<br/>
-
 <a href="https://thepankajgupta.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="560" alt="Hi, I'm Pankaj Gupta — Full Stack Developer at Infotek Solutions, building AI-powered products end to end. ETHGlobal Mumbai 2026 winner, GitHub Campus Expert and GDG Organizer, open to full-time roles from January 2027."></picture></a>
 
 <a href="https://thepankajgupta.com"><img src="https://img.shields.io/badge/Portfolio-0F8B8D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>

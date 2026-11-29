@@ -3,7 +3,7 @@
   <img src="./software.gif" align="right" width="22%" alt="Animated laptop with code, a lightbulb and a spinning gear">
 </picture>
 
-<a href="https://thepankajgupta.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="560" alt="Hi, I'm Pankaj Gupta — Full Stack Developer at Infotek Solutions, building AI-powered products end to end. ETHGlobal Mumbai 2026 winner, GitHub Campus Expert and GDG Organizer, open to full-time roles from January 2027."></picture></a>
+<a href="https://thepankajgupta.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="72%" alt="Hi, I'm Pankaj Gupta — Full Stack Developer at Infotek Solutions, building AI-powered products end to end. ETHGlobal Mumbai 2026 winner, GitHub Campus Expert and GDG Organizer, open to full-time roles from January 2027."></picture></a>
 
 <a href="https://thepankajgupta.com"><img src="https://img.shields.io/badge/Portfolio-0F8B8D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/pankajgupta0695"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMuNSA4LjVoNHYxMmgtNHpNNS41IDIuOGEyLjIgMi4yIDAgMSAxIDAgNC40YTIuMiAyLjIgMCAwIDEgMC00LjR6TTkuOCA4LjVoMy44djEuN2MuNi0xLjEgMi0yIDQtMmM0IDAgNC43IDIuNiA0LjcgNnY2LjNoLTR2LTUuNmMwLTEuNCAwLTMuMS0xLjktMy4xcy0yLjIgMS41LTIuMiAzdjUuN2gtNHoiLz48L3N2Zz4K" alt="LinkedIn"></a>

@@ -3,7 +3,7 @@
   <img src="./software.gif" align="right" width="22%" alt="Animated laptop with code, a lightbulb and a spinning gear">
 </picture>
 
-<a href="https://thepankajgupta.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="72%" alt="Hi, I'm Pankaj Gupta — Software Engineer at Infotek Solutions, building AI-powered products end to end. ETHGlobal Mumbai 2026 winner, GitHub Campus Expert and GDG Organizer, open to full-time roles from January 2027."></picture></a>
+<a href="https://thepankajgupta.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" width="72%" alt="Hi, I'm Pankaj Gupta — Software Engineer at Infotek Solutions, building AI-powered products end to end. ETHGlobal Mumbai 2026 winner, GitHub Campus Expert and GDG Organizer."></picture></a>
 
 <a href="https://thepankajgupta.com"><img src="https://img.shields.io/badge/Portfolio-0F8B8D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/pankajgupta0695"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTMuNSA4LjVoNHYxMmgtNHpNNS41IDIuOGEyLjIgMi4yIDAgMSAxIDAgNC40YTIuMiAyLjIgMCAwIDEgMC00LjR6TTkuOCA4LjVoMy44djEuN2MuNi0xLjEgMi0yIDQtMmM0IDAgNC43IDIuNiA0LjcgNnY2LjNoLTR2LTUuNmMwLTEuNCAwLTMuMS0xLjktMy4xcy0yLjIgMS41LTIuMiAzdjUuN2gtNHoiLz48L3N2Zz4K" alt="LinkedIn"></a>
@@ -17,7 +17,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
-  <img src="./assets/about-light.svg" width="100%" alt="About me — Software Engineer at Infotek Solutions (Australia); builds AI-powered products and full-stack systems; B.E. Computer Engineering at VESIT, CGPA 9.41; GitHub Campus Expert; GDG on Campus Organizer; Sr. Technical Manager at CodeCell; ETHGlobal Mumbai 2026 winner; open to full-time roles from January 2027.">
+  <img src="./assets/about-light.svg" width="100%" alt="About me — Software Engineer at Infotek Solutions (Australia); builds AI-powered products and full-stack systems; B.E. Computer Engineering at VESIT, CGPA 9.41; GitHub Campus Expert; GDG on Campus Organizer; Sr. Technical Manager at CodeCell; ETHGlobal Mumbai 2026 winner.">
 </picture>
 
 ## Experience
@@ -73,7 +73,7 @@
 
 <div align="center">
 
-**Open to full-time Software Engineering roles from January 2027** · [pankajgupta0695@gmail.com](mailto:pankajgupta0695@gmail.com)
+**Let's build something together** · [pankajgupta0695@gmail.com](mailto:pankajgupta0695@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F8B8D,100:33CCCC&height=110&section=footer" width="100%" alt="">
 
